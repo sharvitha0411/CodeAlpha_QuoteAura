@@ -1,20 +1,48 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ✨ QuoteAura
 
-# Run and deploy your AI Studio app
+### Your Daily Dose of Inspiration
 
-This contains everything you need to run your app locally.
+QuoteAura is a Random Quote Generator developed as part of the CodeAlpha App Development Internship.
 
-View your app in AI Studio: https://ai.studio/apps/4ac53432-07a6-4a18-b45c-15da216c877f
+Discover inspiring quotes, explore meaningful thoughts, and find motivation every day.
 
-## Run Locally
+## Features
+- Random quote generation
+- Clean and attractive user interface
+- Simple navigation
+- Responsive design
 
-**Prerequisites:**  Node.js
+## Technologies Used
+- React
+- TypeScript
+- Vite
+- CSS
 
+## How to Run Locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clone this repository.
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the application:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open the local URL displayed in your terminal.
+
+## Developer
+
+**Sharvitha**
+
+## Internship
+
+CodeAlpha App Development Internship
+
+---
+
+*QuoteAura – Every thought has the power to inspire.*
