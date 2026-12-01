@@ -1,0 +1,8 @@
+{
+  "name": "Remix QuoteAura – Random Quote Generator",
+  "description": "A serene, editorial random quote generator with curated categories, daily quote spotlight, favorites, quote history, sharing, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
